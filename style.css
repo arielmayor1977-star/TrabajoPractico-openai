@@ -40,3 +40,18 @@
     align-items: center;
     gap: 20px;
 }
+
+.boton-secundario {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.boton-principal {
+    background-color: #ffffff;
+    color: #000000;
+    text-decoration: none;
+    font-size: 14px;
+    padding: 12px 20px;
+    border-radius: 25px;
+}
