@@ -141,8 +141,8 @@ footer {
 
 .footer-contenido {
     display: flex;
-    justify-content: space-between;
-    gap: 30px;
+    justify-content: flex-start;
+    gap: 150px;
     margin-bottom: 50px;
 }
 
