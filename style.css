@@ -141,3 +141,21 @@
     margin-bottom: 50px;
 }
 
+.footer-contenido h3 {
+    color: #ffffff;
+    font-weight: normal;
+    margin-bottom: 20px;
+}
+
+.footer-contenido h4 {
+    color: #ffffff;
+    font-weight: normal;
+    margin-bottom: 20px;
+}
+
+.footer-contenido p {
+    color: #999999;
+    font-size: 14px;
+    line-height: 1.8;
+}
+
