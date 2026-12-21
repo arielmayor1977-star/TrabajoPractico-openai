@@ -159,3 +159,16 @@
     line-height: 1.8;
 }
 
+.footer-inferior {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #333333;
+    padding-top: 25px;
+}
+
+.footer-inferior p {
+    color: #777777;
+    font-size: 12px;
+}
+
