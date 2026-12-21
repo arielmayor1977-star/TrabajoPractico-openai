@@ -93,3 +93,34 @@
     height: auto;
 }
 
+.soluciones {
+    padding: 80px 50px;
+    background-color: #111111;
+}
+
+.soluciones h2 {
+    font-size: 40px;
+    font-weight: normal;
+    margin-bottom: 20px;
+}
+
+.soluciones-encabezado p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #b5b5b5;
+    max-width: 700px;
+}
+
+.soluciones-tarjetas {
+    display: flex;
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.tarjetas {
+    flex: 1;
+    background-color: #222222;
+    padding: 25px;
+    border-radius: 12px;
+}
+
