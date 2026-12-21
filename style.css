@@ -124,3 +124,8 @@
     border-radius: 12px;
 }
 
+.tarjeta-imagen img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+}
