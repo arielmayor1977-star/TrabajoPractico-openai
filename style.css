@@ -125,6 +125,8 @@ nav a {
     background-color: #222222;
     padding: 25px;
     border-radius: 12px;
+    display: flex;
+    flex-direction: column;
 }
 
 .tarjeta-imagen img {
@@ -175,3 +177,14 @@ footer {
     font-size: 12px;
 }
 
+.tarjeta h3 {
+    font-size: 22px;
+    font-weight: normal;
+    margin-bottom: 10px;
+}
+
+.tarjeta p {
+    font-size: 15px;
+    line-height: 1.6;
+    color: #b5b5b5;
+}
