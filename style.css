@@ -79,8 +79,7 @@ nav a {
 }
 
 .hero p {
-    flex: 1;
-    font-size: 18px;
+      font-size: 18px;
     line-height: 1.6;
     color: #b5b5b5;
     margin-bottom: 30px;
@@ -188,3 +187,28 @@ footer {
     line-height: 1.6;
     color: #b5b5b5;
 }
+
+.tarjeta ul {
+    padding-left: 20px;
+    margin-bottom: 30px;
+}
+
+.tarjeta li {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #b5b5b5;
+    margin-bottom: 10px;
+}
+
+.boton-tarjeta {
+    background-color: #ffffff;
+    color: #000000;
+    text-decoration: none;
+    text-align: center;
+    font-size: 14px;
+    padding: 12px 20px;
+    border-radius: 25px;
+}
+
+
+
