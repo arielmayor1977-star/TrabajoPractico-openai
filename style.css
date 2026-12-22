@@ -168,10 +168,10 @@ footer {
 
 .footer-inferior {
     display: flex;
-    justify-content: space-between;
+    justify-content: center;
     align-items: center;
-    border-top: 1px solid #333333;
-    padding-top: 25px;
+    gap: 10px;
+    padding-top: 20px;
 }
 
 .footer-inferior p {
@@ -213,5 +213,33 @@ footer {
     border-radius: 25px;
 }
 
+.footer-redes {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    margin-bottom: 30px;
+}
 
+.footer-redes a {
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 18px;
+}
 
+.footer-idioma {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    background-color: 20px;
+    border-radius: 25px;
+    padding: 10px 20px;
+    margin: 20px auto 0;
+    width: 220px;
+}
+
+.footer-idioma p {
+    color: #ffffff;
+    font-size: 12px;
+    margin: 0;
+}
