@@ -6,6 +6,7 @@ body {
     color: #ffffff;
     font-family: Arial,sans-serif;
 }
+
 header {
     background-color: #000000;
     padding: 20px 50px;
@@ -31,21 +32,19 @@ nav a {
     font-size: 12px;
 }
 
+
 .logo {
-    display: flex;
-    align-items: center;
-    gap: 8px;
     font-size: 16px;
     font-weight: bold;
     color: #ffffff;
 }
+
 
 .acciones {
     display: flex;
     align-items: center;
     gap: 15px;
 }
-
 
 .busqueda {
     color: #ffffff;
