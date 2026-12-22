@@ -126,6 +126,7 @@ nav a {
     border-radius: 12px;
     display: flex;
     flex-direction: column;
+    justify-content: space-between;
 }
 
 .tarjeta-imagen img {
