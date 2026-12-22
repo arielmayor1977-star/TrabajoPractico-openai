@@ -8,7 +8,7 @@ body {
 }
 header {
     background-color: #000000;
-    padding: 25px 50px;
+    padding: 20px 50px;
 }
 
 nav {
@@ -20,7 +20,7 @@ nav {
 nav ul {
     display: flex;
     list-style: none;
-    gap: 25px;
+    gap: 20px;
     padding: 0;
     margin: 0;
 }
@@ -28,11 +28,14 @@ nav ul {
 nav a {
     color: #ffffff;
     text-decoration: none;
-    font-size: 14px;
+    font-size: 12px;
 }
 
-.logo  {
-    font-size: 24px;
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 16px;
     font-weight: bold;
     color: #ffffff;
 }
@@ -40,7 +43,31 @@ nav a {
 .acciones {
     display: flex;
     align-items: center;
-    gap: 20px;
+    gap: 15px;
+}
+
+
+.busqueda {
+    color: #ffffff;
+    font-size: 14px;
+}
+
+.boton-prueba {
+    background-color: #222222;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 12px;
+    padding: 10px 15px;
+    border-radius: 25px;
+}
+
+.boton-experto {
+    background-color: #ffffff;
+    color: #000000;
+    text-decoration: none;
+    font-size: 12px;
+    padding: 10px 15px;
+    border-radius: 25px;
 }
 
 .boton-secundario {
