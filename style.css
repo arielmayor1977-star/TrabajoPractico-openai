@@ -136,48 +136,6 @@ nav a {
     height: auto;
     border-radius: 8px;
 }
-footer {
-    background-color: #000000;
-    padding: 60px 50px 30px;
-}
-
-.footer-contenido {
-    display: flex;
-    justify-content: flex-start;
-    gap: 150px;
-    margin-bottom: 50px;
-}
-
-.footer-contenido h3 {
-    color: #ffffff;
-    font-weight: normal;
-    margin-bottom: 20px;
-}
-
-.footer-contenido h4 {
-    color: #ffffff;
-    font-weight: normal;
-    margin-bottom: 20px;
-}
-
-.footer-contenido p {
-    color: #999999;
-    font-size: 14px;
-    line-height: 1.8;
-}
-
-.footer-inferior {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    gap: 10px;
-    padding-top: 20px;
-}
-
-.footer-inferior p {
-    color: #777777;
-    font-size: 12px;
-}
 
 .tarjeta h3 {
     font-size: 22px;
@@ -213,6 +171,11 @@ footer {
     border-radius: 25px;
 }
 
+footer {
+    background-color: #000000;
+    padding: 60px 50px 30px;
+}
+
 .footer-redes {
     display: flex;
     justify-content: center;
@@ -226,12 +189,25 @@ footer {
     font-size: 18px;
 }
 
+.footer-inferior {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding-top: 20px;
+}
+
+.footer-inferior p {
+    color: #777777;
+    font-size: 12px;
+}
+
 .footer-idioma {
     display: flex;
     justify-content: center;
     align-items: center;
     gap: 8px;
-    background-color: 20px;
+    background-color: #222222;
     border-radius: 25px;
     padding: 10px 20px;
     margin: 20px auto 0;
