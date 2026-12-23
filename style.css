@@ -93,7 +93,7 @@ nav a {
 }
 
 .hero {
-    display: flex;
+    display: flex-start;
     align-items: center;
     justify-content: flex-start;
     gap: 20px;
