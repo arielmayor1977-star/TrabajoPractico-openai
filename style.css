@@ -122,11 +122,11 @@ nav a {
 }
 
 .hero p {
-      font-size: 16px;
+      font-size: 14px;
     line-height: 1.5;
     color: white;
     margin-bottom: 30px;
-    max-width: 450px;
+    max-width: 500px;
 }
 
 .hero-imagen {
