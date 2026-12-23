@@ -138,6 +138,7 @@ nav a {
 .hero-imagen img {
     width: 100%;
     height: auto;
+    display: block;
 }
 
 .soluciones {
