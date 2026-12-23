@@ -80,9 +80,12 @@ nav a {
 }
 
 .boton-secundario {
+    background-color: #222222;
     color: #ffffff;
     text-decoration: none;
     font-size: 14px;
+    padding: 12px 20px;
+    border-radius: 25px;
 }
 
 .boton-principal {
@@ -141,6 +144,13 @@ nav a {
     width: 100%;
     height: auto;
     display: block;
+    border-radius: 12px;
+}
+.hero-botones {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex-wrap: wrap;
 }
 
 .soluciones {
@@ -367,9 +377,4 @@ footer {
     }
 
 }
-.hero-botones {
-    display: flex;
-    align-items: center;
-    gap: 15px;
-    flex-wrap: wrap;
-}
+
