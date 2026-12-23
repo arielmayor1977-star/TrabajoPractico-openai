@@ -93,8 +93,8 @@ nav a {
 }
 
 .hero {
-    display: flex-start;
-    align-items: center;
+    display: flex;
+    align-items: flex-start
     justify-content: flex-start;
     gap: 20px;
     padding: 80px 30px 50px;
