@@ -107,10 +107,10 @@ nav a {
     overflow-wrap: break-word;
 }
 .hero .hero-etiqueta {
-    font-size: 11px;
+     font-size: 12px;
     font-weight: normal;
     line-height: 1.2;
-    color: #b5b5b5;
+    color: #e0e0e0;
     margin-bottom: 10px;
 }
 
