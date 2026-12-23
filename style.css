@@ -1,5 +1,7 @@
 @import url("https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css");
-
+* {
+    box-sizing: border-box;
+}
 body {
     margin: 0;
     background-color: #000000;
@@ -8,8 +10,8 @@ body {
 }
 
 header {
-     background-color: #000000;
-    padding: 20px 30px;
+    background-color: #000000;
+    padding: 15px 30px;
     position: fixed;
     top: 0;
     left: 0;
@@ -94,10 +96,10 @@ nav a {
 
 .hero {
     display: flex;
-    align-items: flex-start
-    justify-content: flex-start;
-    gap: 20px;
-    padding: 80px 30px 220px;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    padding: 100px 30px 120px;
 }
 
 .hero-contenido {
