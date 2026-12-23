@@ -51,7 +51,7 @@ nav a {
 .acciones {
     display: flex;
     align-items: center;
-    gap: 15px;
+    gap: 8px;
 }
 
 .busqueda {
