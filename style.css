@@ -22,7 +22,6 @@ ul {
 
 .encabezado {
     background-color: #000000;
-    border-bottom: 1px solid #262626;
     position: sticky;
     top: 0;
     z-index: 10;
@@ -179,6 +178,7 @@ ul {
     border-radius: 12px;
 }
 
+/* Sección “Encuentra la solución adecuada” */
 .soluciones {
     background-color: #000000;
     padding: 80px 16px;
@@ -228,6 +228,7 @@ ul {
     display: flex;
     flex-direction: column;
     gap: 14px;
+    width: 100%;
 }
 
 .tarjeta img {
@@ -256,6 +257,7 @@ ul {
     display: flex;
     flex-direction: column;
     gap: 8px;
+    margin-bottom: 8px;
 }
 
 .tarjeta li {
@@ -264,9 +266,26 @@ ul {
     line-height: 1.5;
 }
 
+.boton-tarjeta {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    color: #ffffff;
+    font-size: 13px;
+    font-weight: 500;
+    margin-top: auto;
+    padding: 10px 0;
+    width: fit-content;
+}
+
+.boton-tarjeta:hover {
+    text-decoration: underline;
+}
+
+/* Footer inferior */
 .pie {
     background-color: #000000;
-    border-top: 1px solid #262626;
     padding: 48px 16px 32px;
 }
 
@@ -351,10 +370,11 @@ ul {
     .soluciones-tarjetas {
         flex-direction: row;
         flex-wrap: wrap;
+        gap: 24px;
     }
 
     .tarjeta {
-        width: 48%;
+        width: calc(50% - 12px);
     }
 
     .pie {
@@ -399,12 +419,15 @@ ul {
     }
 
     .soluciones-tarjetas {
+        flex-direction: row;
         flex-wrap: nowrap;
+        align-items: stretch;
         gap: 24px;
     }
 
     .tarjeta {
-        width: 33%;
+        flex: 1 1 0;
+        width: auto;
     }
 }
 
