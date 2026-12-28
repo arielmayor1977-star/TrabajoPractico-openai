@@ -75,6 +75,13 @@ ul {
     color: #ffffff;
     font-size: 13px;
     font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    gap: 4px;
+}
+
+.busqueda {
+    font-size: 14px;
 }
 
 .acciones {
@@ -85,7 +92,10 @@ ul {
 }
 
 .boton-secundario {
-    display: inline-block;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
     background-color: #222222;
     color: #ffffff;
     font-size: 13px;
@@ -95,7 +105,10 @@ ul {
 }
 
 .boton-claro {
-    display: inline-block;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
     background-color: #ffffff;
     color: #000000;
     font-size: 13px;
@@ -253,12 +266,14 @@ ul {
     display: flex;
     flex-wrap: wrap;
     justify-content: center;
-    gap: 20px;
+    gap: 22px;
 }
 
 .pie-redes a {
     color: #ffffff;
-    font-size: 13px;
+    font-size: 18px;
+    display: inline-flex;
+    align-items: center;
 }
 
 .pie-inferior {
@@ -283,6 +298,10 @@ ul {
     font-size: 12px;
     padding: 8px 16px;
     border-radius: 20px;
+}
+
+.pie-idioma i {
+    font-size: 14px;
 }
 
 @media (min-width: 768px) {
