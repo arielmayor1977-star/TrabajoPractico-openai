@@ -40,14 +40,12 @@ ul {
     gap: 16px;
 }
 
-/* Punto 2: agrupar logo y menú a la izquierda */
 .nav-izquierda {
     display: flex;
     align-items: center;
     gap: 36px;
 }
 
-/* Punto 1: Business más grande y blanco */
 .marca {
     display: flex;
     align-items: center;
@@ -73,7 +71,6 @@ ul {
     letter-spacing: -0.2px;
 }
 
-/* Punto 5: links más suaves, livianos y espaciados */
 .menu {
     display: none;
     flex-wrap: wrap;
@@ -149,7 +146,6 @@ ul {
     gap: 16px;
 }
 
-/* Punto 4: etiqueta del hero más clara */
 .hero-etiqueta {
     color: #d4d4d4;
     font-size: 13px;
@@ -184,32 +180,35 @@ ul {
 }
 
 .soluciones {
-    background-color: #111111;
-    padding: 60px 16px;
+    background-color: #000000;
+    padding: 80px 16px;
 }
 
 .soluciones-encabezado {
     width: 100%;
-    max-width: 1320px;
+    max-width: 720px;
     margin: 0 auto;
-    padding-bottom: 32px;
+    padding-bottom: 48px;
     display: flex;
     flex-direction: column;
-    gap: 12px;
+    align-items: center;
+    text-align: center;
+    gap: 16px;
 }
 
 .soluciones-titulo {
     color: #ffffff;
-    font-size: 28px;
-    font-weight: 600;
-    line-height: 1.2;
+    font-size: 32px;
+    font-weight: 500;
+    line-height: 1.15;
+    letter-spacing: -0.5px;
 }
 
 .soluciones-texto {
-    color: #b5b5b5;
-    font-size: 15px;
-    line-height: 1.6;
-    max-width: 700px;
+    color: #d4d4d4;
+    font-size: 16px;
+    line-height: 1.5;
+    max-width: 600px;
 }
 
 .soluciones-tarjetas {
@@ -218,35 +217,37 @@ ul {
     margin: 0 auto;
     display: flex;
     flex-direction: column;
-    gap: 24px;
+    gap: 32px;
 }
 
 .tarjeta {
-    background-color: #222222;
-    border: 1px solid #333333;
-    border-radius: 12px;
-    padding: 20px;
+    background-color: transparent;
+    border: none;
+    border-radius: 0;
+    padding: 0;
     display: flex;
     flex-direction: column;
-    gap: 16px;
+    gap: 14px;
 }
 
 .tarjeta img {
     display: block;
     width: 100%;
     height: auto;
-    border-radius: 8px;
+    border-radius: 10px;
 }
 
 .tarjeta h3 {
     color: #ffffff;
     font-size: 20px;
-    font-weight: 600;
+    font-weight: 500;
+    margin-top: 6px;
 }
 
 .tarjeta p {
-    color: #cccccc;
+    color: #d4d4d4;
     font-size: 14px;
+    line-height: 1.5;
 }
 
 .tarjeta ul {
@@ -260,6 +261,7 @@ ul {
 .tarjeta li {
     color: #b5b5b5;
     font-size: 14px;
+    line-height: 1.5;
 }
 
 .pie {
@@ -360,7 +362,6 @@ ul {
     }
 }
 
-/* Punto 3: menos aire arriba del hero en escritorio y alineación más fiel */
 @media (min-width: 1024px) {
     .menu {
         display: flex;
@@ -390,11 +391,16 @@ ul {
     }
 
     .soluciones {
-        padding: 84px 36px;
+        padding: 100px 36px;
+    }
+
+    .soluciones-titulo {
+        font-size: 46px;
     }
 
     .soluciones-tarjetas {
         flex-wrap: nowrap;
+        gap: 24px;
     }
 
     .tarjeta {
