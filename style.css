@@ -40,10 +40,18 @@ ul {
     gap: 16px;
 }
 
+/* Punto 2: agrupar logo y menú a la izquierda */
+.nav-izquierda {
+    display: flex;
+    align-items: center;
+    gap: 36px;
+}
+
+/* Punto 1: Business más grande y blanco */
 .marca {
     display: flex;
     align-items: center;
-    gap: 8px;
+    gap: 10px;
 }
 
 .logo {
@@ -59,29 +67,36 @@ ul {
 }
 
 .marca-texto {
-    color: #b5b5b5;
-    font-size: 14px;
+    color: #ffffff;
+    font-size: 16px;
     font-weight: 600;
+    letter-spacing: -0.2px;
 }
 
+/* Punto 5: links más suaves, livianos y espaciados */
 .menu {
     display: none;
     flex-wrap: wrap;
     align-items: center;
-    gap: 20px;
+    gap: 26px;
 }
 
 .menu a {
-    color: #ffffff;
+    color: #d4d4d4;
     font-size: 13px;
-    font-weight: 600;
+    font-weight: 500;
     display: inline-flex;
     align-items: center;
     gap: 4px;
 }
 
+.menu a:hover {
+    color: #ffffff;
+}
+
 .busqueda {
     font-size: 14px;
+    margin-left: 8px;
 }
 
 .acciones {
@@ -122,7 +137,7 @@ ul {
     width: 100%;
     max-width: 1320px;
     margin: 0 auto;
-    padding: 40px 16px 60px;
+    padding: 36px 16px 60px;
     display: flex;
     flex-direction: column;
     gap: 28px;
@@ -134,10 +149,11 @@ ul {
     gap: 16px;
 }
 
+/* Punto 4: etiqueta del hero más clara */
 .hero-etiqueta {
-    color: #b5b5b5;
+    color: #d4d4d4;
     font-size: 13px;
-    font-weight: 600;
+    font-weight: 500;
 }
 
 .hero-titulo {
@@ -314,7 +330,7 @@ ul {
     }
 
     .hero {
-        padding: 52px 28px 76px;
+        padding: 44px 28px 76px;
     }
 
     .hero-titulo {
@@ -344,6 +360,7 @@ ul {
     }
 }
 
+/* Punto 3: menos aire arriba del hero en escritorio y alineación más fiel */
 @media (min-width: 1024px) {
     .menu {
         display: flex;
@@ -351,22 +368,25 @@ ul {
 
     .hero {
         flex-direction: row;
-        align-items: center;
+        align-items: flex-start;
         justify-content: space-between;
         gap: 44px;
-        padding: 68px 36px 96px;
+        padding: 36px 36px 80px;
     }
 
     .hero-contenido {
-        width: 52%;
+        width: 50%;
+        padding-top: 44px;
     }
 
     .hero-imagen {
-        width: 46%;
+        width: 48%;
     }
 
     .hero-titulo {
-        font-size: 54px;
+        font-size: 56px;
+        font-weight: 500;
+        line-height: 1.06;
     }
 
     .soluciones {
